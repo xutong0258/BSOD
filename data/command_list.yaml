@@ -1,0 +1,28 @@
+- '!analyze -v'
+- vertarget
+- '!sysinfo cpuinfo'
+- '!sysinfo cpumicrocode'
+- '!sysinfo cpuspeed'
+- '!sysinfo smbios'
+- '!VM'
+- '.load storagekd '
+- '!storclass'
+- '!storagekd.storclass ffffe60022a37060 2'
+- '!storadapter'
+- '!storadapter ffffe60022cf8050'
+- '!storadapter ffffe60022800050'
+- '!storunit ffffe60022823060'
+- '!storunit ffffe60022cf81a0'
+- '!pnptriage'
+- '!devnode 1'
+- '!devnode 0 1'
+- .load ndiskd
+- '!ndiskd.oid'
+- .load usb3kd
+- '!usb_tree'
+- '!locks'
+- '!thread ffffe60022a2d040'
+- '!irp ffffe600216e9b80'
+- '!devstack ffffe60020c79030'
+- '!powertriage'
+- .logclose

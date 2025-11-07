@@ -1,0 +1,1625 @@
+BSOD_Supcious_Driver: NTFS
+BUGCHECK_CODE: e2
+BUGCHECK_P1: '0'
+BUGCHECK_P2: '0'
+BUGCHECK_P3: '0'
+BUGCHECK_P4: '0'
+Bugcheck_Analysis: '
+
+  MANUALLY_INITIATED_CRASH (e2)
+
+  The user manually initiated this crash dump.
+
+  Arguments:
+
+  Arg1: 0000000000000000
+
+  Arg2: 0000000000000000
+
+  Arg3: 0000000000000000
+
+  Arg4: 0000000000000000'
+CPUID: 'AMD Ryzen 3 2200U with Radeon Vega Mobile Gfx  '
+Conext_Memory_Corruption_Status: 1
+DISK_HARDWARE_ERROR_Status: 0
+Device_State_Context: '0xffffe60021de4830 pci D3 !podev FxDevice: !fxdevice  WAIT_WAKE_IRP
+  !irp Related Threads !rcdrlogdump
+
+  Upper DO 0xffffe60021de1840 ACPI !podev
+
+  ***Error in InitTypeRead for WppTraceControlBlock'
+Disk_Status_Abnormal: 1
+FAILURE_BUCKET_ID: MANUALLY_INITIATED_CRASH_i8042prt!I8xProcessCrashDump
+Locks_Context:
+  - '0: kd> **** DUMP OF ALL RESOURCE OBJECTS ****'
+  - 'KD: Scanning for held locks.....'
+  - Resource @ 0xffffe60020c79a38    Shared 8 owning threads
+  - Contention Count = 11
+  - 'Threads: ffffe6002730c080-01<*> ffffe600233af080-01<*> ffffe60027562680-01<*> ffffe60026801080-01<*>'
+  - ffffe60026811280-01<*> ffffe60021278040-02<*> ffffe6002731e080-01<*> ffffe60024db8640-01<*>
+  - Resource @ 0xffffe60020c79aa0    Shared 1 owning threads
+  - 'Threads: ffffe600274fe040-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60020c795e8    Exclusively owned
+  - Contention Count = 113
+  - NumberOfExclusiveWaiters = 1
+  - 'Threads: ffffe60022a2d040-01<*>'
+  - 'Threads Waiting On Exclusive Access:'
+  - ffffe600233af080
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe6002293e940    Exclusively owned
+  - Contention Count = 2481
+  - NumberOfExclusiveWaiters = 4
+  - 'Threads: ffffe60027562680-01<*>'
+  - 'Threads Waiting On Exclusive Access:'
+  - ffffe60025d65080       ffffe60025a1e500       ffffe600274fe040       ffffe60022a2d040
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60022963bb0    Exclusively owned
+  - Contention Count = 49
+  - NumberOfExclusiveWaiters = 5
+  - 'Threads: ffffe600233af080-01<*>'
+  - 'Threads Waiting On Exclusive Access:'
+  - ffffe60020f22040       ffffe6002105e040       ffffe60026811280       ffffe6002730c080
+  - ffffe600275d6700
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60022955a10    Exclusively owned
+  - Contention Count = 7237
+  - NumberOfExclusiveWaiters = 1
+  - 'Threads: ffffe60022a2d040-01<*>'
+  - 'Threads Waiting On Exclusive Access:'
+  - ffffe60021278040
+  - 'KD: Scanning for held locks..'
+  - Resource @ 0xffffe60022944b90    Shared 1 owning threads
+  - Contention Count = 97
+  - NumberOfExclusiveWaiters = 2
+  - 'Threads: ffffe60026801080-01<*>'
+  - 'Threads Waiting On Exclusive Access:'
+  - ffffe60024db8640       ffffe6002731e080
+  - 'KD: Scanning for held locks................................'
+  - Resource @ 0xffffe600256607d0    Shared 1 owning threads
+  - Contention Count = 2
+  - 'Threads: ffffe60026d50080-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe600235d8100    Shared 1 owning threads
+  - 'Threads: ffffe600277b1700-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe6002313ee00    Shared 1 owning threads
+  - Contention Count = 2
+  - 'Threads: ffffe60027534700-01<*>'
+  - 'KD: Scanning for held locks........'
+  - Resource @ 0xffffe60022d1f770    Exclusively owned
+  - 'Threads: ffffe6002105e040-01<*>'
+  - Resource @ 0xffffe60022d1f820    Shared 1 owning threads
+  - 'Threads: ffffe6002105e040-01<*>'
+  - 'KD: Scanning for held locks..............'
+  - Resource @ 0xffffe60026629af0    Shared 1 owning threads
+  - 'Threads: ffffe600268aa700-01<*>'
+  - 'KD: Scanning for held locks..'
+  - Resource @ 0xffffe600265425e0    Exclusively owned
+  - Contention Count = 8
+  - 'Threads: ffffe60024db8640-01<*>'
+  - Resource @ 0xffffe60026542690    Shared 1 owning threads
+  - Contention Count = 9
+  - 'Threads: ffffe60024db8640-01<*>'
+  - 'KD: Scanning for held locks.....'
+  - Resource @ 0xffffe600267dad40    Shared 1 owning threads
+  - 'Threads: ffffe6002174e080-01<*>'
+  - 'KD: Scanning for held locks.....'
+  - Resource @ 0xffffe60026813f50    Shared 1 owning threads
+  - 'Threads: ffffe60026811280-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe600268134e0    Exclusively owned
+  - 'Threads: ffffe60026811280-01<*>'
+  - Resource @ 0xffffe60026813590    Exclusively owned
+  - 'Threads: ffffe60026811280-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60026809710    Shared 1 owning threads
+  - Contention Count = 14
+  - 'Threads: ffffe60027122700-01<*>'
+  - 'KD: Scanning for held locks.....'
+  - Resource @ 0xffffe6002685d5a0    Shared 1 owning threads
+  - 'Threads: ffffe60026b83080-01<*>'
+  - 'KD: Scanning for held locks.....'
+  - Resource @ 0xffffe600233b5970    Exclusively owned
+  - Contention Count = 3
+  - 'Threads: ffffe600233af080-01<*>'
+  - 'KD: Scanning for held locks...'
+  - Resource @ 0xffffe6002698d8d0    Shared 1 owning threads
+  - Contention Count = 2
+  - 'Threads: ffffe60022abd700-01<*>'
+  - 'KD: Scanning for held locks...'
+  - Resource @ 0xffffe600269cf7a0    Shared 1 owning threads
+  - 'Threads: ffffe6002338d2c0-01<*>'
+  - 'KD: Scanning for held locks...'
+  - Resource @ 0xffffe60026c18050    Exclusively owned
+  - 'Threads: ffffe60020f22040-01<*>'
+  - Resource @ 0xffffe60026c18100    Shared 1 owning threads
+  - 'Threads: ffffe60020f22040-01<*>'
+  - 'KD: Scanning for held locks.......................'
+  - Resource @ 0xffffe60025b79a30    Shared 1 owning threads
+  - 'Threads: ffffe600251be080-01<*>'
+  - 'KD: Scanning for held locks.....'
+  - Resource @ 0xffffe60025bee560    Exclusively owned
+  - 'Threads: ffffe60022a2d040-01<*>'
+  - Resource @ 0xffffe60025bee610    Shared 1 owning threads
+  - 'Threads: ffffe60022a2d040-01<*>'
+  - 'KD: Scanning for held locks...'
+  - Resource @ 0xffffe60023668830    Shared 1 owning threads
+  - 'Threads: ffffe60022d1e080-01<*>'
+  - 'KD: Scanning for held locks.............'
+  - Resource @ 0xffffe60025d9a7e0    Shared 1 owning threads
+  - 'Threads: ffffe60027325040-01<*>'
+  - 'KD: Scanning for held locks.........'
+  - Resource @ 0xffffe60026a90e00    Shared 1 owning threads
+  - Contention Count = 1
+  - 'Threads: ffffe60021048700-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60026ab5e00    Shared 1 owning threads
+  - Contention Count = 1
+  - 'Threads: ffffe60027774080-01<*>'
+  - 'KD: Scanning for held locks........'
+  - Resource @ 0xffffe60026bdb600    Shared 1 owning threads
+  - 'Threads: ffffe60027985080-01<*>'
+  - 'KD: Scanning for held locks...'
+  - Resource @ 0xffffe60026bffbb0    Shared 1 owning threads
+  - 'Threads: ffffe60021aeb700-01<*>'
+  - 'KD: Scanning for held locks........'
+  - Resource @ 0xffffe60026e26a20    Shared 1 owning threads
+  - 'Threads: ffffe60027be7700-01<*>'
+  - 'KD: Scanning for held locks.................'
+  - Resource @ 0xffffe60026f54d20    Shared 1 owning threads
+  - 'Threads: ffffe60027244600-01<*>'
+  - 'KD: Scanning for held locks................'
+  - Resource @ 0xffffe60027258d00    Exclusively owned
+  - 'Threads: ffffe6002730c080-01<*>'
+  - 'KD: Scanning for held locks..............'
+  - Resource @ 0xffffe60027306600    Exclusively owned
+  - 'Threads: ffffe6002730c080-01<*>'
+  - Resource @ 0xffffe600273066b0    Exclusively owned
+  - 'Threads: ffffe6002730c080-01<*>'
+  - 'KD: Scanning for held locks......'
+  - Resource @ 0xffffe60027236100    Shared 1 owning threads
+  - 'Threads: ffffe6002738e080-01<*>'
+  - 'KD: Scanning for held locks.......................'
+  - Resource @ 0xffffe600277909d0    Shared 2 owning threads
+  - Contention Count = 1
+  - 'Threads: ffffe600275cf700-01<*> ffffe6002158c700-01<*>'
+  - 'KD: Scanning for held locks..'
+  - Resource @ 0xffffe6002777a050    Exclusively owned
+  - 'Threads: ffffe600233af080-01<*>'
+  - Resource @ 0xffffe6002777a100    Exclusively owned
+  - Contention Count = 1
+  - 'Threads: ffffe600233af080-01<*>'
+  - 'KD: Scanning for held locks...................'
+  - Resource @ 0xffffe60027a232d0    Exclusively owned
+  - Contention Count = 17
+  - 'Threads: ffffe600275d6700-01<*>'
+  - 'KD: Scanning for held locks.......'
+  - Resource @ 0xffffe600277d6eb0    Shared 1 owning threads
+  - 'Threads: ffffe60025d37700-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60026bf7b80    Shared 1 owning threads
+  - 'Threads: ffffe60020d92080-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60025bd4820    Exclusively owned
+  - 'Threads: ffffe60021278040-01<*>'
+  - Resource @ 0xffffe60025bd48d0    Exclusively owned
+  - Contention Count = 1
+  - 'Threads: ffffe60021278040-01<*>'
+  - 'KD: Scanning for held locks..................'
+  - Resource @ 0xffffe60022dad350    Shared 1 owning threads
+  - 'Threads: ffffe6002770b080-01<*>'
+  - 'KD: Scanning for held locks.........'
+  - Resource @ 0xffffe600231cd290    Exclusively owned
+  - Contention Count = 3
+  - 'Threads: ffffe60025d65080-01<*>'
+  - 'KD: Scanning for held locks.......'
+  - Resource @ 0xffffe60021a514e0    Shared 1 owning threads
+  - 'Threads: ffffe60026fcf140-01<*>'
+  - 'KD: Scanning for held locks...............................'
+  - Resource @ 0xffffe600218c3050    Exclusively owned
+  - 'Threads: ffffe60025d65080-01<*>'
+  - Resource @ 0xffffe600218c3100    Exclusively owned
+  - 'Threads: ffffe60025d65080-01<*>'
+  - 'KD: Scanning for held locks..........'
+  - Resource @ 0xffffe6002428ae18    Shared 1 owning threads
+  - 'Threads: ffffe60022a2d040-01<*>'
+  - 'KD: Scanning for held locks..........'
+  - Resource @ 0xffffe600216ecbb0    Exclusively owned
+  - 'Threads: ffffe60025a1e500-01<*>'
+  - Resource @ 0xffffe600216ecc60    Exclusively owned
+  - 'Threads: ffffe60025a1e500-01<*>'
+  - 'KD: Scanning for held locks....'
+  - Resource @ 0xffff91868dc4c510    Exclusively owned
+  - 'Threads: ffffe60027562680-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60021017418    Shared 1 owning threads
+  - 'Threads: ffffe600233af080-01<*>'
+  - 'KD: Scanning for held locks.'
+  - Resource @ 0xffffe60027655260    Exclusively owned
+  - 'Threads: ffffe60026801080-01<*>'
+  - 'KD: Scanning for held locks.'
+  - 11018 total locks, 60 locks currently held
+Locks_thread_Address: ffffe60022a2d040
+Locks_thread_Status: 1
+Locks_thread_context:
+  - '0: kd> THREAD ffffe60022a2d040  Cid 0004.011c  Teb: 0000000000000000 Win32Thread:
+  0000000000000000 WAIT: (WrResource) KernelMode Non-Alertable'
+  - ffff91868bd7f8c8  SynchronizationEvent
+  - 'IRP List:'
+  - 'ffffe600216e9b80: (0006,0478) Flags: 00060003  Mdl: ffffe600218f9cb0'
+  - Not impersonating
+  - DeviceMap                 ffffc28ff6e18ba0
+  - 'Owning Process            ffffe60020c4a480       Image:         System'
+  - 'Attached Process          N/A            Image:         N/A'
+  - 'Wait Start TickCount      5281498        Ticks: 229 (0:00:00:03.578)'
+  - 'Context Switch Count      13475          IdealProcessor: 0'
+  - UserTime                  00:00:00.000
+  - KernelTime                00:00:00.000
+  - Win32 Start Address nt!MiMappedPageWriter (0xfffff803961bf5b0)
+  - Stack Init ffff91868bd80c90 Current ffff91868bd7f430
+  - Base ffff91868bd81000 Limit ffff91868bd7b000 Call 0000000000000000
+  - Priority 18  BasePriority 8  IoPriority 2  PagePriority 5
+  - 'Child-SP          RetAddr               : Args to Child                                                           :
+  Call Site'
+  - 'ffff9186`8bd7f470 fffff803`960f3530     : 00000000`00000000 ffffe600`22a2d100 ffff9186`00000000
+  ffff9186`8bd7f760 : nt!KiSwapContext+0x76'
+  - 'ffff9186`8bd7f5b0 fffff803`960f2eae     : ffffe600`22a2d040 ffffe600`22a2d140 ffffe600`22a2d100
+  00001f80`00000000 : nt!KiSwapThread+0x190'
+  - 'ffff9186`8bd7f670 fffff803`960f2689     : 00000000`0000008b 00000000`00000000 00000000`00000000
+  ffff9186`8bd7f8c8 : nt!KiCommitThreadWait+0x10e'
+  - 'ffff9186`8bd7f710 fffff803`960f06cd     : ffff9186`8bd7f8c8 fffff803`0000001b 00000000`00000000
+  ffffd406`70909000 : nt!KeWaitForSingleObject+0x1c9'
+  - 'ffff9186`8bd7f7f0 fffff803`96136a40     : ffffe600`2293e940 ffff9186`8bd7f8b8 ffff0000`00010224
+  fffff803`961a3bf0 : nt!ExpWaitForResource+0x6d'
+  - 'ffff9186`8bd7f870 fffff802`c85af3e5     : ffff9186`8bd804b0 00000000`00000002 00000000`00000001
+  00000000`02adb201 : nt!ExAcquireResourceExclusiveLite+0x1b0'
+  - 'ffff9186`8bd7f900 fffff802`c85ae0f6     : ffffc28f`f71a4b40 ffffe600`21583018 ffff9186`8bd7fac0
+  00000000`00000001 : NTFS!LfsQueryLastLsn+0x35'
+  - 'ffff9186`8bd7f930 fffff802`c8564a7a     : ffffc28f`f70a9bf0 ffff9186`8bd7fc10 ffffc28f`00000400
+  ffffe600`00000001 : NTFS!NtfsWriteLog+0xbb6'
+  - 'ffff9186`8bd7fb80 fffff802`c85c0b78     : 00000000`00000200 ffffc28f`f70a9c80 fffffff0`00000000
+  fffff803`96140a92 : NTFS!NtfsWriteFileSizes+0x36a'
+  - 'ffff9186`8bd7fd10 fffff802`c85c1641     : 00000000`00000000 fffff803`9613fda0 ffffe600`00000007
+  00000000`00000004 : NTFS!NtOfsSetLength+0x174'
+  - 'ffff9186`8bd7fe40 fffff802`c85c04b1     : ffffe600`21583018 00000000`00000001 00000000`02adb1c0
+  ffffe600`22955a70 : NTFS!NtOfsPutData+0x51'
+  - 'ffff9186`8bd7ff80 fffff802`c85c02e9     : ffffe600`21583018 ffffc28f`fe343ab0 ffffc28f`fe261770
+  ffffc28f`f70a9bf0 : NTFS!NtfsWriteFcbUsnRecordToJournal+0xf5'
+  - 'ffff9186`8bd80090 fffff802`c85b5be9     : ffffc28f`fe343b01 ffffc28f`fe2616a0 ffffc28f`f70a9bf0
+  ffffc28f`fe343ab0 : NTFS!NtfsWriteUsnJournalChanges+0x269'
+  - 'ffff9186`8bd80110 fffff802`c84be6da     : 00000000`00000000 ffffc28f`fe343ab0 00000000`00000000
+  fffff802`c7adae00 : NTFS!NtfsPostUsnChangeWithOverrideOption+0x429'
+  - 'ffff9186`8bd801f0 fffff802`c84bb550     : ffffe600`21583018 ffff9186`8bd804c8 ffff9186`8bd804c8
+  00000000`00000000 : NTFS!NtfsCommonWrite+0x2eba'
+  - 'ffff9186`8bd80480 fffff803`960c88d9     : ffffe600`219dd010 ffffe600`216e9b80 00000000`00000000
+  ffffe600`216e9f68 : NTFS!NtfsFsdWrite+0x1d0'
+  - 'ffff9186`8bd80550 fffff802`c7ad8773     : ffffe600`216e9b80 ffff9186`8bd80630 00000000`00000000
+  00000000`00000000 : nt!IofCallDriver+0x59'
+  - 'ffff9186`8bd80590 fffff802`c7ad6db6     : ffff9186`8bd80620 00000000`00000001 ffffe600`21609301
+  00000000`00000002 : FLTMGR!FltpLegacyProcessingAfterPreCallbacksCompleted+0x1a3'
+  - 'ffff9186`8bd80600 fffff803`960c88d9     : ffffe600`216e9b80 fffff803`9609c4c8 ffffe600`216e9b80
+  ffffe600`218f9cb0 : FLTMGR!FltpDispatch+0xb6'
+  - 'ffff9186`8bd80660 fffff803`961a4d01     : ffffe600`216e9b80 ffffe600`218f9cb0 ffffe600`25bee700
+  fffff803`96411e40 : nt!IofCallDriver+0x59'
+  - 'ffff9186`8bd806a0 fffff803`96147fc7     : 00000000`00000000 ffffe600`218f9be0 ffffe600`25bee1d0
+  00000000`00000000 : nt!IoAsynchronousPageWrite+0x13d'
+  - 'ffff9186`8bd806f0 fffff803`961bf72f     : fffff803`96411e40 ffffe600`22a2d040 fffff803`96411e40
+  ffffe600`218f9cb0 : nt!MiGatherMappedPages+0x423'
+  - 'ffff9186`8bd807b0 fffff803`960b8f87     : fffff803`964a4380 ffffe600`22a2d040 00000000`00000080
+  fffff803`961bf5b0 : nt!MiMappedPageWriter+0x17f'
+  - 'ffff9186`8bd80c10 fffff803`961f9676     : fffff803`94987180 ffffe600`22a2d040 fffff803`960b8f40
+  00000000`00000000 : nt!PspSystemThreadStartup+0x47'
+  - 'ffff9186`8bd80c60 00000000`00000000     : ffff9186`8bd81000 ffff9186`8bd7b000 00000000`00000000
+  00000000`00000000 : nt!KiStartSystemThread+0x16'
+MODULE_NAME: i8042prt
+Memory_Status_Abnormal: 1
+NDIS_OID_Context: '
+
+  ALL PENDING OIDs
+
+
+  No pending or queued OIDs were found.'
+NDIS_OID_Pending_Status: 0
+OS_Version_ID: 16299.15
+STACK_TEXT: 'STACK_TEXT:
+
+  fffff803`9824ae98 fffff802`cd0f6887     : 00000000`000000e2 00000000`00000000 00000000`00000000
+  00000000`00000000 : nt!KeBugCheckEx
+
+  fffff803`9824aea0 fffff802`cd0f623f     : ffffe600`23540800 00000000`00000001 00000000`00000001
+  00000000`00000004 : i8042prt!I8xProcessCrashDump+0x24f
+
+  fffff803`9824aee0 fffff803`9612eda5     : fffff803`9824afd0 ffffe600`235406b0 fffff803`9824afa0
+  ffffe600`23540b94 : i8042prt!I8042KeyboardInterruptService+0x3cf
+
+  fffff803`9824af60 fffff803`961f559f     : fffff803`9823cb50 ffff8181`d5b82280 00000000`00001243
+  ffffe600`20c4a480 : nt!KiCallInterruptServiceRoutine+0xa5
+
+  fffff803`9824afa0 fffff803`961f5847     : 00000000`00000001 00000000`00000000 fffff803`9823cc00
+  00000000`00000000 : nt!KiInterruptSubDispatch+0x10f
+
+  fffff803`9823cad0 fffff803`961f7212     : 00000000`00000000 fffff803`94987180 fffff803`964a4380
+  ffffe600`27a55700 : nt!KiInterruptDispatch+0x37
+
+  fffff803`9823cc60 00000000`00000000     : fffff803`9823d000 fffff803`98237000 00000000`00000000
+  00000000`00000000 : nt!KiIdleLoop+0x32
+
+  SYMBOL_NAME:  i8042prt!I8xProcessCrashDump+24f'
+Stack_Memory_Operation_Status: 0
+Storclass_FDO1_Context:
+  - '0: kd> Storage class device ffffe60022a37060 with extension at ffffe60022a371b0'
+  - ''
+  - Classpnp Internal Information at ffffe60022a36010
+  - ''
+  - 'Transfer Packet Engine:'
+  - ''
+  - Packet          Status  DL Irp          Opcode  Sector/ListId   UL Irp
+  - '--------         ------ --------         ------ --------------- --------'
+  - ffffe60024da6010 Queued ffffe60027631570   00   ffffe6002192b680 \Windows\System32\wininet.dll
+  - ffffe60024d9e010 Queued ffffe600275dcc20   00   ffffe60025c954f0 \Windows\System32\twinui.dll
+  - ffffe60024db1270 Queued ffffe600276b1e10   00   ffffe600272a14f0 \Windows\System32\bdesvc.dll
+  - ffffe60024ddd400 Queued ffffe60027943e10   00   ffffe600268ef710 \Windows\Microsoft.NET\Framework64\v4.0.30319\clr.dll
+  - ffffe60024de1230 Queued ffffe6002793fbd0   00   ffffe6002190e230 \Windows\System32\esent.dll
+  - ffffe60024de33c0 Queued ffffe60024d8a840   00   ffffe600215f0b80 \$LogFile
+  - ffffe60024de4db0 Queued ffffe60024de4bb0   00   ffffe60020fe2010 \Windows\System32\DeviceDirectoryClient.dll
+  - ffffe60024de4370 Queued ffffe60024dc4a00   00   ffffe60021855840 \Windows\System32\SearchProtocolHost.exe
+  - ffffe60024dc4310  Free  ffffe60024de6a00
+  - ffffe60024d9e4e0 Queued ffffe600212fc940   00   ffffe600214ec570 \Windows\System32\rpcss.dll
+  - ffffe60021340b80 Queued ffffe600243aac10   00   ffffe60025673b80 \Windows\System32\WPTaskScheduler.dll
+  - ffffe60020d6a1f0  Free  ffffe60027284e10
+  - ffffe60027674740 Queued ffffe6002370ebb0   00   ffffe60027119410 \Windows\System32\kernel32.dll
+  - ffffe600276cec50 Queued ffffe60024dd2880   00   ffffe600215653f0 \Windows\System32\wevtsvc.dll
+  - ffffe600274d5e80 Queued ffffe60021558b80   00   ffffe6002194cb80 \Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.16299.125_none_15cbcf8893620c09\comctl32.dll
+  - ffffe6002132c560 Queued ffffe6002785f190   00   ffffe600219f6b80 \Windows\System32\diagperf.dll
+  - ffffe600278f29d0 Queued ffffe6002192c010   00   ffffe60027b24010 \Windows\System32\PortableDeviceTypes.dll
+  - ffffe600268c3520 Queued ffffe600218368b0   00   ffffe600233b5310 \Windows\System32\wow64.dll
+  - ffffe60021472010 Queued ffffe60022cc7910   00   ffffe600220a5b80 \Windows\Microsoft.NET\Framework64\v4.0.30319\clr.dll
+  - ffffe60026e2e5b0 Queued ffffe6002197c010   00   ffffe600218e37a0 \Windows\System32\uxtheme.dll
+  - ffffe60021903010 Queued ffffe60022040510   00   ffffe60024df8b80 \Windows\System32\schedsvc.dll
+  - ffffe600214e7e00  Free  ffffe600214ef190
+  - ffffe60026941880 Queued ffffe60026e156f0   00   ffffe600219f4010 \$Mft
+  - ffffe6002180f340  Free  ffffe600212d29f0
+  - ffffe600219bd320 Queued ffffe600218724c0   00   ffffe60021852b80 \Windows\System32\combase.dll
+  - ffffe60022c6d260 Queued ffffe600219e1bd0   00   ffffe600217c3b80 \Windows\System32\cdp.dll
+  - ffffe600272e8270 Queued ffffe600218cd420   00   ffffe60025c7b010 \Windows\System32\mssrch.dll
+  - ffffe600215168c0  Free  ffffe600214fe420
+  - ffffe6002724fe80 Queued ffffe60021a349e0   00   ffffe60026894010 \Windows\System32\atiadlxx.dll
+  - ffffe600278c7580 Queued ffffe60026837240   00   ffffe60027a6eb80 \Windows\System32\winlogon.exe
+  - ''
+  - 'Pending Idle Requests: 0x0'
+  - ''
+  - ''
+  - 'Failed Requests:'
+  - ''
+  - Srb    Scsi
+  - Opcode Status Status Sense Code  Sector/ListId   Time Stamp
+  - '------ ------ ------ ---------- --------------- ------------'
+  - 28     0e     00    00 00 00      002fc746    08:09:33.314  Retried
+  - 28     0e     00    00 00 00      001ce0ef    08:09:33.314  Retried
+  - 28     0e     00    00 00 00      00194e57    08:09:33.314  Retried
+  - 28     0e     00    00 00 00      00194e57    08:10:03.330  Retried
+  - 28     0e     00    00 00 00      001ce0ef    08:10:03.330  Retried
+  - 28     0e     00    00 00 00      02137501    08:10:03.330  Retried
+  - 28     0e     00    00 00 00      003532d7    08:10:03.330  Retried
+  - 28     0e     00    00 00 00      00194e57    08:10:33.330  Retried
+  - 28     0e     00    00 00 00      002f59b2    08:10:33.330  Retried
+  - 28     0e     00    00 00 00      003532d7    08:10:33.330  Retried
+  - 28     0e     00    00 00 00      02137501    08:10:33.330  Retried
+  - 28     0e     00    00 00 00      001cc63b    08:10:33.330  Retried
+  - 28     0e     00    00 00 00      001ce0ef    08:10:33.330  Retried
+  - 28     0e     00    00 00 00      001cc63b    08:11:03.330  Retried
+  - 28     0e     00    00 00 00      001c683c    08:11:03.330  Retried
+  - 28     0e     00    00 00 00      00bdbb79    08:11:03.330  Retried
+  - ''
+  - Classpnp External Information at ffffe60022a371b0
+  - ''
+  - TOSHIBA MQ01ACF050 AV0A3E            779ECF7BT
+  - ''
+  - Minidriver information at ffffe60022a37670
+  - Attached device object at ffffe60022823060
+  - Physical device object at ffffe60022823060
+  - ''
+  - 'Media Geometry:'
+  - ''
+  - Bytes in a Sector = 512
+  - Sectors per Track = 63
+  - Tracks / Cylinder = 255
+  - Media Length      = 500107862016 bytes = ~465 GB
+  - ''
+  - dt classpnp!_FUNCTIONAL_DEVICE_EXTENSION ffffe60022a371b0
+  - ''
+  - ''
+  - To get port level details, please use !storunit ffffe60022823060
+Storclass_FDO1_DeviceID: TOSHIBA MQ01ACF050
+Storclass_FDO1_Failed_Requests_Status: 1
+Storclass_FDO1_address: ffffe60022a37060
+System_State_Context: 'PopAction :fffff803963ed7c0
+
+  Current System State..: Working
+
+  Target System State...: Unspecified
+
+  State.................: - Idle(0)'
+Trap_Frame_Context: 'TRAP_FRAME:  fffff803964a4380 -- (.trap 0xfffff803964a4380)
+
+  NOTE: The trap frame does not contain all registers.
+
+  Some register values may be zeroed or incorrect.
+
+  rax=0000000000000000 rbx=0000000000000000 rcx=0000000000000000
+
+  rdx=0000000000000000 rsi=0000000000000000 rdi=0000000000000000
+
+  rip=0000000000000000 rsp=0002000200000000 rbp=fffff803964a4380
+
+  r8=0000000000000000  r9=0000000000000000 r10=0000000000000000
+
+  r11=0000000000000000 r12=0000000000000000 r13=0000000000000000
+
+  r14=0000000000000000 r15=0000000000000000
+
+  iopl=0         nv up di pl nz na pe nc
+
+  00000000`00000000 ??              ???
+
+  Resetting default scope'
+VM_Context: '0: kd> unable to get nt!PspSessionIdBitmap
+
+  Page File: \??\C:\pagefile.sys
+
+  Current:   3932160 Kb  Free Space:   3932152 Kb
+
+  Minimum:   3932160 Kb  Maximum:     11534336 Kb
+
+  Page File: \??\C:\swapfile.sys
+
+  Current:    262144 Kb  Free Space:    262136 Kb
+
+  Minimum:    262144 Kb  Maximum:      5705628 Kb
+
+  Virtual Store Paging File
+
+  Current:  15338088 Kb  Free Space:  15338080 Kb
+
+  Minimum:  15338088 Kb  Maximum:     15338088 Kb
+
+
+  Physical Memory:           950938 (    3803752 Kb)
+
+  Available Pages:           651829 (    2607316 Kb)
+
+  ResAvail Pages:            858303 (    3433212 Kb)
+
+  Locked IO Pages:                0 (          0 Kb)
+
+  Free System PTEs:      4294972899 (17179891596 Kb)
+
+  Modified Pages:              9058 (      36232 Kb)
+
+  Modified PF Pages:           8938 (      35752 Kb)
+
+  Modified No Write Pages:       29 (        116 Kb)
+
+  NonPagedPool Usage:           249 (        996 Kb)
+
+  NonPagedPoolNx Usage:       29732 (     118928 Kb)
+
+  NonPagedPool Max:      4294967296 (17179869184 Kb)
+
+  PagedPool  0:               33078 (     132312 Kb)
+
+  PagedPool  1:                2131 (       8524 Kb)
+
+  PagedPool  2:                2206 (       8824 Kb)
+
+  PagedPool  3:                2216 (       8864 Kb)
+
+  PagedPool  4:                2191 (       8764 Kb)
+
+  PagedPool Usage:            41822 (     167288 Kb)
+
+  PagedPool Maximum:     4294967296 (17179869184 Kb)
+
+  Processor Commit:             825 (       3300 Kb)
+
+  Unable to read nt!_LIST_ENTRY.Flink at 0000000000000000
+
+  Shared Commit:              24605 (      98420 Kb)
+
+  Special Pool:                   0 (          0 Kb)
+
+  Kernel Stacks:               6426 (      25704 Kb)
+
+  Pages For MDLs:              1762 (       7048 Kb)
+
+  ContigMem Pages:                0 (          0 Kb)
+
+  Partition Pages:                0 (          0 Kb)
+
+  Pages For AWE:                  0 (          0 Kb)
+
+  NonPagedPool Commit:        26266 (     105064 Kb)
+
+  PagedPool Commit:           41822 (     167288 Kb)
+
+  Driver Commit:              21773 (      87092 Kb)
+
+  Boot Commit:                 3119 (      12476 Kb)
+
+  PFN Array Commit:           11691 (      46764 Kb)
+
+  SmallNonPagedPtesCommit:      272 (       1088 Kb)
+
+  SlabAllocatorPages:             0 (          0 Kb)
+
+  SkPagesInUnchargedSlabs:        0 (          0 Kb)
+
+  CrossPartitionCommit:           0 (          0 Kb)
+
+  System PageTables:            488 (       1952 Kb)
+
+  ProcessLockedFilePages:         6 (         24 Kb)
+
+  Pagefile Hash Pages:            0 (          0 Kb)
+
+  Sum System Commit:         139055 (     556220 Kb)
+
+  Total Private:             195340 (     781360 Kb)
+
+  Misc/Transient Commit:      11517 (      46068 Kb)
+
+  Committed pages:           345912 (    1383648 Kb)
+
+  Commit limit:             1933978 (    7735912 Kb)
+
+
+  Pid ImageName                        Commit   SharedCommit        Debt
+
+
+  cb4 AdminService.exe              201192 Kb        1944 Kb        0 Kb
+
+  1520 SearchUI.exe                   50176 Kb        7380 Kb        0 Kb
+
+  14b0 ShellExperienceHost.exe        30416 Kb       10688 Kb        0 Kb
+
+  1888 OSAgingTool.exe                27352 Kb        3212 Kb        0 Kb
+
+  1340 explorer.exe                   26260 Kb        5576 Kb        0 Kb
+
+  374 dwm.exe                        23700 Kb       36256 Kb        0 Kb
+
+  880 svchost.exe                    23104 Kb        1944 Kb        0 Kb
+
+  1858 TestDevice.exe                 22076 Kb        2404 Kb        0 Kb
+
+  d2c svchost.exe                    20800 Kb        2064 Kb        0 Kb
+
+  1a6c FileTransfer.exe               18636 Kb        2332 Kb        0 Kb
+
+  3a4 svchost.exe                    15120 Kb        2292 Kb        0 Kb
+
+  a28 SearchIndexer.exe              14184 Kb        2864 Kb        0 Kb
+
+  520 svchost.exe                    12904 Kb        1924 Kb        0 Kb
+
+  18d4 svchost.exe                    10420 Kb        2940 Kb        0 Kb
+
+  1720 svchost.exe                     9880 Kb        2620 Kb        0 Kb
+
+  1828 SynTPEnh.exe                    9132 Kb        7632 Kb        0 Kb
+
+  4e8 svchost.exe                     8988 Kb        1928 Kb        0 Kb
+
+  3fc svchost.exe                     8156 Kb         352 Kb        0 Kb
+
+  4f8 svchost.exe                     7440 Kb        2004 Kb        0 Kb
+
+  1174 OneDrive.exe                    7096 Kb        3308 Kb        0 Kb
+
+  d0c svchost.exe                     6612 Kb        2192 Kb        0 Kb
+
+  2b8 sppsvc.exe                      6076 Kb        1904 Kb        0 Kb
+
+  18ac conhost.exe                     5976 Kb        2932 Kb        0 Kb
+
+  d24 svchost.exe                     5788 Kb        1944 Kb        0 Kb
+
+  113c svchost.exe                     5692 Kb        2452 Kb        0 Kb
+
+  1a38 conhost.exe                     5564 Kb        2928 Kb        0 Kb
+
+  1af4 svchost.exe                     5384 Kb        2188 Kb        0 Kb
+
+  bac spoolsv.exe                     5140 Kb        1944 Kb        0 Kb
+
+  b28 svchost.exe                     4984 Kb        1948 Kb        0 Kb
+
+  10e4 sihost.exe                      4892 Kb        2700 Kb        0 Kb
+
+  2a4 lsass.exe                       4824 Kb         416 Kb        0 Kb
+
+  15b8 RuntimeBroker.exe               4604 Kb        2484 Kb        0 Kb
+
+  294 services.exe                    4452 Kb         344 Kb        0 Kb
+
+  6dc svchost.exe                     4300 Kb        1920 Kb        0 Kb
+
+  11c4 taskhostw.exe                   4272 Kb        3268 Kb        0 Kb
+
+  1488 RadeonSettings.exe              4000 Kb        2976 Kb        0 Kb
+
+  1628 RuntimeBroker.exe               3828 Kb        2468 Kb        0 Kb
+
+  e64 svchost.exe                     3728 Kb        1948 Kb        0 Kb
+
+  5f4 svchost.exe                     3568 Kb        1924 Kb        0 Kb
+
+  ab8 svchost.exe                     3444 Kb        1932 Kb        0 Kb
+
+  d34 svchost.exe                     3428 Kb        2192 Kb        0 Kb
+
+  10fc svchost.exe                     3268 Kb        2452 Kb        0 Kb
+
+  79c svchost.exe                     3228 Kb        1928 Kb        0 Kb
+
+  410 svchost.exe                     3216 Kb        1948 Kb        0 Kb
+
+  122c winvnc.exe                      3024 Kb        2932 Kb        0 Kb
+
+  cd0 SecurityHealthService.ex        2940 Kb        1952 Kb        0 Kb
+
+  a14 svchost.exe                     2852 Kb        2448 Kb        0 Kb
+
+  a60 svchost.exe                     2844 Kb        1940 Kb        0 Kb
+
+  37c fontdrvhost.exe                 2728 Kb        2188 Kb        0 Kb
+
+  1208 svchost.exe                     2708 Kb        2192 Kb        0 Kb
+
+  12d0 ctfmon.exe                      2692 Kb        2948 Kb        0 Kb
+
+  15ec svchost.exe                     2684 Kb        1952 Kb        0 Kb
+
+  9f4 svchost.exe                     2672 Kb        1936 Kb        0 Kb
+
+  720 svchost.exe                     2672 Kb        1920 Kb        0 Kb
+
+  704 LPlatSvc.exe                    2576 Kb        1936 Kb        0 Kb
+
+  1ad8 cmd.exe                         2572 Kb         344 Kb        0 Kb
+
+  d1c svchost.exe                     2500 Kb        1936 Kb        0 Kb
+
+  590 svchost.exe                     2480 Kb        1956 Kb        0 Kb
+
+  898 atieclxx.exe                    2464 Kb        2208 Kb        0 Kb
+
+  cc8 svchost.exe                     2436 Kb        2052 Kb        0 Kb
+
+  2f8 winlogon.exe                    2416 Kb        4588 Kb        0 Kb
+
+  444 svchost.exe                     2392 Kb        1932 Kb        0 Kb
+
+  cbc SynTPEnhService.exe             2368 Kb        1956 Kb        0 Kb
+
+  cf4 winvnc.exe                      2296 Kb        1944 Kb        0 Kb
+
+  c18 svchost.exe                     2284 Kb        1936 Kb        0 Kb
+
+  d40 svchost.exe                     2260 Kb        1940 Kb        0 Kb
+
+  260 csrss.exe                       2176 Kb       20404 Kb        0 Kb
+
+  48c svchost.exe                     2120 Kb        1944 Kb        0 Kb
+
+  12c0 slui.exe                        2056 Kb        1944 Kb        0 Kb
+
+  110c slui.exe                        2056 Kb        1944 Kb        0 Kb
+
+  198 svchost.exe                     2040 Kb        1940 Kb        0 Kb
+
+  650 svchost.exe                     2028 Kb        1924 Kb        0 Kb
+
+  13a4 svchost.exe                     2020 Kb        1924 Kb        0 Kb
+
+  b64 svchost.exe                     2000 Kb        1940 Kb        0 Kb
+
+  638 svchost.exe                     1992 Kb        1940 Kb        0 Kb
+
+  1bc4 MSASCuiL.exe                    1980 Kb        2208 Kb        0 Kb
+
+  114c taskhostw.exe                   1956 Kb        1940 Kb        0 Kb
+
+  960 svchost.exe                     1944 Kb        1928 Kb        0 Kb
+
+  500 svchost.exe                     1892 Kb        1932 Kb        0 Kb
+
+  890 svchost.exe                     1888 Kb        1928 Kb        0 Kb
+
+  940 svchost.exe                     1872 Kb        1940 Kb        0 Kb
+
+  8f8 svchost.exe                     1868 Kb        1928 Kb        0 Kb
+
+  a2c svchost.exe                     1856 Kb        1924 Kb        0 Kb
+
+  6fc ibmpmsvc.exe                    1840 Kb        1936 Kb        0 Kb
+
+  94c svchost.exe                     1832 Kb        1992 Kb        0 Kb
+
+  15ac svchost.exe                     1808 Kb        1940 Kb        0 Kb
+
+  900 svchost.exe                     1728 Kb        1944 Kb        0 Kb
+
+  17e8 SppExtComObj.Exe                1724 Kb        1924 Kb        0 Kb
+
+  12a0 svchost.exe                     1704 Kb        1940 Kb        0 Kb
+
+  1088 LPlatSvc.exe                    1704 Kb        2924 Kb        0 Kb
+
+  cd8 svchost.exe                     1640 Kb        1936 Kb        0 Kb
+
+  ab0 svchost.exe                     1636 Kb        1924 Kb        0 Kb
+
+  19d0 TrustedInstaller.exe            1544 Kb        1968 Kb        0 Kb
+
+  1e4 csrss.exe                       1544 Kb        7112 Kb        0 Kb
+
+  378 fontdrvhost.exe                 1340 Kb        1912 Kb        0 Kb
+
+  aec svchost.exe                     1320 Kb        1924 Kb        0 Kb
+
+  3e8 SearchProtocolHost.exe          1308 Kb        2004 Kb        0 Kb
+
+  eb4 svchost.exe                     1292 Kb        1932 Kb        0 Kb
+
+  7a4 atiesrxx.exe                    1288 Kb        1940 Kb        0 Kb
+
+  24c wininit.exe                     1284 Kb        1904 Kb        0 Kb
+
+  888 svchost.exe                     1264 Kb        4048 Kb        0 Kb
+
+  6b4 svchost.exe                     1264 Kb        1940 Kb        0 Kb
+
+  d14 svchost.exe                     1224 Kb        1936 Kb        0 Kb
+
+  364 svchost.exe                      924 Kb         344 Kb        0 Kb
+
+  175c svchost.exe                      648 Kb         344 Kb        0 Kb
+
+  154 smss.exe                         452 Kb         244 Kb        0 Kb
+
+  1664 svchost.exe                      384 Kb         240 Kb        0 Kb
+
+  4 System                           152 Kb        1292 Kb        0 Kb
+
+  19ac wsqmcons.exe                      72 Kb           0 Kb        0 Kb
+
+  18c8 pwrtest_win10x64_rs3.exe          72 Kb           0 Kb        0 Kb
+
+  17fc svchost.exe                       72 Kb           0 Kb        0 Kb
+
+  1308 userinit.exe                      72 Kb           0 Kb        0 Kb
+
+  7d4 taskhostw.exe                     72 Kb           0 Kb        0 Kb
+
+  43c svchost.exe                       72 Kb           0 Kb        0 Kb
+
+  244 smss.exe                          72 Kb           0 Kb        0 Kb
+
+  a0 taskhostw.exe                     72 Kb           0 Kb        0 Kb
+
+  8d8 MemCompression                    32 Kb           0 Kb        0 Kb'
+blocked_IRP_address: ffffe600216e9b80
+blocked_IRP_address_status: 1
+blocked_IRP_driver: NTFS
+blocked_device_Address: ffffe60020c79030
+blocked_device_Context:
+  - '0: kd>   !DevObj           !DrvObj            !DevExt           ObjectName'
+  - ffffe60022951df0  \FileSystem\FltMgr ffffe60022951f40
+  - '> ffffe60020c79030  \FileSystem\NTFS   ffffe60020c79180'
+blocked_device_DevExta_address: ffffe60020c79180
+blocked_irp_context:
+  - '0: kd> Irp is active with 12 stacks 11 is current (= 0xffffe600216e9f20)'
+  - 'Mdl=ffffe600218f9cb0: No System Buffer: Thread ffffe60022a2d040:  Irp stack trace.'
+  - cmd  flg cl Device   File     Completion-Context
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '[N/A(0), N/A(0)]'
+  - 0  0 00000000 00000000 00000000-00000000
+  - ''
+  - 'Args: 00000000 00000000 00000000 00000000'
+  - '>[IRP_MJ_WRITE(4), N/A(0)]'
+  - 0 e0 ffffe60020c79030 ffffe60025bee700 fffff802c7ad5ff0-ffffe600219dd010 Success
+    Error Cancel
+  - "\\FileSystem\\NTFS\tFLTMGR!FltpPassThroughCompletion"
+  - 'Args: 00001000 00000000 00000000 00000000'
+  - '[IRP_MJ_WRITE(4), N/A(0)]'
+  - 0  1 ffffe60022951df0 ffffe60025bee700 00000000-00000000    pending
+  - \FileSystem\FltMgr
+  - 'Args: 00001000 00000000 00000000 00000000'
+  - ''
+  - 'Irp Extension present at 0xffffe600216e9fb0:'
+  - ''
+  - 'Activity ID: {00000000-0000-0000-0000-000000000000}'
+blocked_thread_Address: ffffe60022a2d040
+cpuinfo_Context: '0: kd> [CPU Information]
+
+  ~MHz = REG_DWORD 2495
+
+  Component Information = REG_BINARY 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+
+  Configuration Data = REG_FULL_RESOURCE_DESCRIPTOR ff,ff,ff,ff,ff,ff,ff,ff,0,0,0,0,0,0,0,0
+
+  Identifier = REG_SZ AMD64 Family 23 Model 17 Stepping 0
+
+  ProcessorNameString = REG_SZ AMD Ryzen 3 2200U with Radeon Vega Mobile Gfx
+
+  Update Status = REG_SZ Newer Patch Not Available"
+
+  VendorIdentifier = REG_SZ AuthenticAMD'
+cpumicrocode_context: '0: kd> Initial Microcode Version: 00000000:08101004
+
+  Cached Microcode Version: 00000000:00000000
+
+  Processor Family: 17
+
+  Processor Model: 11
+
+  Processor Stepping: 00
+
+  Note: Cached Microcode Version is not detected!'
+cpuspeed_context: '0: kd> CPUID:           "AMD Ryzen 3 2200U with Radeon Vega Mobile
+  Gfx  "
+
+  Rated Speed:     Not detected!
+
+  Measured Speed:  2495'
+locks_thread_Status_Abnormal: 1
+pending_Removal_status: 0
+smbios_context: '0: kd> [SMBIOS Data Tables v3.1]
+
+  [DMI Version - 0]
+
+  [2.0 Calling Convention - No]
+
+  [Table Size - 2160 bytes]
+
+
+  [32Bit Memory Error Information (Type 18) - Length 23 - Handle 0000h]
+
+  [Physical Memory Array (Type 16) - Length 23 - Handle 0001h]
+
+  Location                      03h - SystemBoard/Motherboard
+
+  Use                           03h - System Memory
+
+  Memory Error Correction       03h - None
+
+  Maximum Capacity              16777216KB
+
+  Memory Error Inf Handle       0000h
+
+  Number of Memory Devices      2
+
+  [Memory Array Mapped Address (Type 19) - Length 31 - Handle 0002h]
+
+  Starting Address              00000000h
+
+  Ending Address                003fffffh
+
+  Memory Array Handle           0001h
+
+  Partition Width               01
+
+  Extended Starting Address     0000000000000000h
+
+  Extended Ending Address       0000000000000000h
+
+  [Cache Information (Type 7) - Length 27 - Handle 0003h]
+
+  Socket Designation            L1 - Cache
+
+  Cache Configuration           0180h - WBEnabled Int NonSocketed L1
+
+  Maximum Cache Size            00c0h - 192K
+
+  Installed Size                00c0h - 192K
+
+  Supported SRAM Type           0010h - Pipeline-Burst
+
+  Current SRAM Type             0010h - Pipeline-Burst
+
+  Cache Speed                   1ns
+
+  Error Correction Type         Specification Reserved
+
+  System Cache Type             Unified
+
+  Associativity                 8-way Set-Associative
+
+  Maximum Cache Size 2          c0 - 00000192l Kb
+
+  Installed Cache Size 2        c0 - 00000192l Kb
+
+  [Cache Information (Type 7) - Length 27 - Handle 0004h]
+
+  Socket Designation            L2 - Cache
+
+  Cache Configuration           0181h - WBEnabled Int NonSocketed L2
+
+  Maximum Cache Size            0400h - 1024K
+
+  Installed Size                0400h - 1024K
+
+  Supported SRAM Type           0010h - Pipeline-Burst
+
+  Current SRAM Type             0010h - Pipeline-Burst
+
+  Cache Speed                   1ns
+
+  Error Correction Type         Specification Reserved
+
+  System Cache Type             Unified
+
+  Associativity                 8-way Set-Associative
+
+  Maximum Cache Size 2          400 - 00001024l Kb
+
+  Installed Cache Size 2        400 - 00001024l Kb
+
+  [Cache Information (Type 7) - Length 27 - Handle 0005h]
+
+  Socket Designation            L3 - Cache
+
+  Cache Configuration           0182h - WBEnabled Int NonSocketed L3
+
+  Maximum Cache Size            1000h - 4096K
+
+  Installed Size                1000h - 4096K
+
+  Supported SRAM Type           0010h - Pipeline-Burst
+
+  Current SRAM Type             0010h - Pipeline-Burst
+
+  Cache Speed                   1ns
+
+  Error Correction Type         Specification Reserved
+
+  System Cache Type             Unified
+
+  Associativity                 16-way Set-Associative
+
+  Maximum Cache Size 2          1000 - 00004096l Kb
+
+  Installed Cache Size 2        1000 - 00004096l Kb
+
+  [Processor Information (Type 4) - Length 48 - Handle 0006h]
+
+  Socket Designation            FP5
+
+  Processor Type                Central Processor
+
+  Processor Family              6bh - AMD Zen Processor Family
+
+  Processor Manufacturer        Advanced Micro Devices, Inc.
+
+  Processor ID                   100f8100fffb8b17
+
+  Processor Version             AMD Ryzen 3 2200U with Radeon Vega Mobile Gfx
+
+  Processor Voltage             8ch - 1.2V
+
+  External Clock                100MHz
+
+  Max Speed                     3400MHz
+
+  Current Speed                 2500MHz
+
+  Status                        Enabled Populated
+
+  Processor Upgrade             None
+
+  L1 Cache Handle               0003h
+
+  L2 Cache Handle               0004h
+
+  L3 Cache Handle               0005h
+
+  Serial Number
+
+  Asset Tag Number
+
+  Part Number                   None
+
+  Core Count                    2
+
+  Core Enabled                  2
+
+  Thread Count                  4
+
+  Processor Characteristics     fc
+
+  Enabled Characteristics:
+
+  0x 2: 64-bit Capable
+
+  0x 3: Multi-Core
+
+  0x 4: Hardware Thread
+
+  0x 5: Execute Protection
+
+  0x 6: Enhanced Virtualization
+
+  0x 7: Power/Performance Control
+
+  Processor Family 2            006bh - AMD Zen Processor Family
+
+  Core Count 2                  2
+
+  Core Enabled 2                2
+
+  Thread Count 2                4
+
+  [32Bit Memory Error Information (Type 18) - Length 23 - Handle 0007h]
+
+  [Memory Device (Type 17) - Length 40 - Handle 0008h]
+
+  Memory Error Info Handle      0007h
+
+  Total Width                   64 bits
+
+  Data Width                    64 bits
+
+  Size                          4096MB
+
+  Form Factor                   0dh - SODIMM
+
+  Device Set                    [None]
+
+  Device Locator                DIMM 0
+
+  Bank Locator                  P0 CHANNEL B
+
+  Memory Type                   1ah - DDR4
+
+  Type Detail                   4080h - Synchronous Unbuffered (Unregistered)
+
+  Speed                         2400MHz
+
+  Manufacturer                  Micron Technology
+
+  Serial Number
+
+  Asset Tag Number              [String Not Specified]
+
+  Part Number                   4ATF51264HZ-2G3B1
+
+  Attributes                    1
+
+  Extended Size                 0
+
+  Configured Memory Speed       2400
+
+  Minimum Voltage               1200
+
+  Maximum Voltage               1200
+
+  Configured Voltage            1200
+
+  [Memory Device Mapped Address (Type 20) - Length 35 - Handle 0009h]
+
+  Starting Address              00000000h
+
+  Ending Address                003fffffh
+
+  Memory Device Handle          0008h
+
+  Mem Array Mapped Adr Handle   0002h
+
+  Partition Row Position        [Unknown]
+
+  Interleave Position           [Unknown]
+
+  Interleave Data Depth         [Unknown]
+
+  Extended Starting Address     0000000000000000h
+
+  Extended Ending Address       0000000000000000h
+
+  [ (Type 256) - Length 13 - Handle 000ah]
+
+  [BIOS Information (Type 0) - Length 24 - Handle 000bh]
+
+  Vendor                        LENOVO
+
+  BIOS Version                  R0UET10W (0.10V07 )
+
+  BIOS Starting Address Segment e000
+
+  BIOS Release Date             12/27/2017
+
+  BIOS ROM Size                 1000000
+
+  BIOS Characteristics
+
+  07: - PCI Supported
+
+  09: - Plug and Play Supported
+
+  11: - Upgradeable FLASH BIOS
+
+  12: - BIOS Shadowing Supported
+
+  15: - CD-Boot Supported
+
+  16: - Selectable Boot Supported
+
+  19: - EDD Supported
+
+  24: - 720KB Floppy Supported
+
+  26: - Print Screen Device Supported
+
+  27: - Keyboard Services Supported
+
+  28: - Serial Services Supported
+
+  29: - Printer Services Supported
+
+  30: - CGA/Mono Services Supported
+
+  49: - System Vendor Reserved
+
+  52: - System Vendor Reserved
+
+  BIOS Characteristic Extensions
+
+  00: - ACPI Supported
+
+  01: - USB Legacy Supported
+
+  08: - BIOS Boot Specification Supported
+
+  10: - Enable Targeted Content Distribution
+
+  11: - UEFI Specification Supported
+
+  BIOS Major Revision           0
+
+  BIOS Minor Revision           10
+
+  EC Firmware Major Revision    0
+
+  EC Firmware Minor Revision    10
+
+  [System Information (Type 1) - Length 27 - Handle 000ch]
+
+  Manufacturer                  LENOVO
+
+  Product Name                  EE585SIT08
+
+  Version                       ThinkPad E585
+
+  Serial Number                 PF10UYM9
+
+  UUID                          00000000-0000-0000-0000-000000000000
+
+  Wakeup Type                   Power Switch
+
+  SKUNumber                     LENOVO_MT_EE58_BU_Think_FM_ThinkPad E585
+
+  Family                        ThinkPad E585
+
+  [BaseBoard Information (Type 2) - Length 15 - Handle 000dh]
+
+  Manufacturer                  LENOVO
+
+  Product                       EE585SIT08
+
+  Version                       Not Defined
+
+  Serial Number                 L1HF7B9001K
+
+  Asset Tag
+
+  Feature Flags                 09h
+
+  00: - Motherboard
+
+  03: - Replaceable
+
+  Location                      Not Available
+
+  Chassis Handle                0000h
+
+  Board Type                    0ah - Processor/Memory Module
+
+  Number of Child Handles       0
+
+  [System Enclosure (Type 3) - Length 22 - Handle 000eh]
+
+  Manufacturer                  LENOVO
+
+  Chassis Type                  Notebook
+
+  Version                       None
+
+  Serial Number
+
+  Asset Tag Number
+
+  Bootup State                  Unknown
+
+  Power Supply State            Unknown
+
+  Thermal State                 Unknown
+
+  Security Status               Unknown
+
+  OEM Defined                   0
+
+  Height                        0U
+
+  Number of Power Cords         0
+
+  Number of Contained Elements  0
+
+  Contained Element Size        0
+
+  [Onboard Devices Information (Type 10) - Length 6 - Handle 0024h]
+
+  Note: The On Board Device Information (Type 10) struct is obsolete as of SMBIOs
+  spec v2.6  Number of Devices             1
+
+  01: Type                      Video [enabled]
+
+  01: Description               AMD Carrizo FP4 GPU
+
+  [Onboard Devices Information (Type 10) - Length 6 - Handle 0025h]
+
+  Note: The On Board Device Information (Type 10) struct is obsolete as of SMBIOs
+  spec v2.6  Number of Devices             1
+
+  01: Type                      Sound [enabled]
+
+  01: Description               AZALIA HD Audio
+
+  [Onboard Devices Information (Type 10) - Length 6 - Handle 0026h]
+
+  Note: The On Board Device Information (Type 10) struct is obsolete as of SMBIOs
+  spec v2.6  Number of Devices             1
+
+  01: Type                      Specification Reserved [enabled]
+
+  01: Description               AMD Carrizo FP4
+
+  [Onboard Devices Information (Type 10) - Length 6 - Handle 0027h]
+
+  Note: The On Board Device Information (Type 10) struct is obsolete as of SMBIOs
+  spec v2.6  Number of Devices             1
+
+  01: Type                      Unknown [enabled]
+
+  01: Description               ST TPM ST33TPMF12SPI
+
+  [OEM Strings (Type 11) - Length 5 - Handle 0028h]
+
+  Number of Strings             1
+
+  1                            OEM default string
+
+  [ (Type 256) - Length 26 - Handle 002bh]
+
+  [ (Type 256) - Length 19 - Handle 002ch]
+
+  [ (Type 256) - Length 7 - Handle 002fh]
+
+  [32Bit Memory Error Information (Type 18) - Length 23 - Handle 0030h]
+
+  [ (Type 256) - Length 22 - Handle 0033h]
+
+  [ (Type 256) - Length 6 - Handle 0034h]
+
+  [ (Type 256) - Length 19 - Handle 0035h]
+
+  [ (Type 256) - Length 19 - Handle 0036h]
+
+  [ (Type 256) - Length 23 - Handle 0037h]
+
+  [ (Type 256) - Length 15 - Handle 0038h]
+
+  [ (Type 256) - Length 18 - Handle 0039h]
+
+  [ (Type 256) - Length 4 - Handle feffh]'
+storadapter_adapter1_Context:
+  - '0: kd> RAID ADAPTER'
+  - 'DeviceObj: ffffe60022800050   AdapterExt: ffffe600228001a0   DriverObj:  ffffe60021da2220'
+  - 'DeviceState: Working'
+  - 'LowerDO: ffffe60021ddce40  PhysicalDO: ffffe60021ddc060'
+  - 'SlowLock: Free  RemLock: -666'
+  - 'SystemPowerState: Working  AdapterPowerState: D0  IO Model: Full Duplex'
+  - 'Bus: 6  Slot: 0  DMA: ffffe600228059a0  Interrupt: 0000000000000000'
+  - 'Allocated ResourceList: ffffe60021ffc910'
+  - 'Translated ResourceList: ffffe60021ffc8b0'
+  - 'Gateway: Outstanding: 1  Lower: 31  High: 31'
+  - 'PortConfigInfo: ffffe600228002d0'
+  - 'HwInit: ffffe60021ffc010   HwDeviceExt: ffffe600228049c0  (656 bytes)'
+  - 'SrbExt: 10768 bytes  LUExt: 0 bytes'
+  - ''
+  - 'Normal Logical Units:'
+  - Product                 SCSI ID  Object            Extension          Pnd Out Ct
+    State
+  - '---------------------------------------------------------------------------------------'
+  - 'ERROR: Unable to retrieve InquiryData offset'
+  - 0  0  0  ffffe60022823060  ffffe600228231b0   24   1  0  Working
+  - ''
+  - 'Zombie Logical Units:'
+  - Product                 SCSI ID  Object            Extension          Pnd Out Ct
+    State
+  - '--------------------------------------------------------------------------------------'
+  - ''
+  - '!storloglist ffffe600228001a0'
+storadapter_adapter1_SurpriseRemoval_Status: 0
+storadapter_adapter1_address: ffffe60022cf8050
+storadapter_adapter1_driver: \Driver\BHTPCRDR
+storadapter_adapter2_address: ffffe60022800050
+storadapter_adapter2_driver: \Driver\storahci
+storadapter_storunit1_Outstanding_IRP_Context:
+  - '[Outstanding Requests]'
+  - ''
+  - IRP               SRB Type   SRB               XRB               Command           MDL               SGList            Timeout
+  - '-----------------------------------------------------------------------------------------------------------------------------------'
+  - ffffe600243aac10  [STORAGE]  ffff8181d57eeed0  ffff8181d57ec010  SCSI/READ (10)    ffffe60024b33c20  ffff8181d57ec0f8  30s
+  - ''
+storadapter_storunit1_Outstanding_IRP_Status: 1
+storadapter_storunit1_address: ffffe60022823060
+storadapter_storunit1_context: '0: kd>    DO: ffffe60022823060   Ext: ffffe600228231b0   Adapter:
+  ffffe600228001a0   Working
+
+  ERROR: Unable to retrieve InquiryData offset
+
+  Vendor:   Product:   SCSI ID: (0, 0, 0)
+
+  Claimed Enumerated
+
+  SlowLock: Free  RemLock: 26  PageCount: 2
+
+  QueueTagList: ffffe600228232b0     Outstanding: Head: 0000000000000000  Tail: 0000000000000000  Timeout:
+  0 (Ticking Down)
+
+  DeviceQueue: ffffe60022823340  Depth: 31  Status: Not Frozen   PauseCount: 0  BusyCount:
+  0
+
+  IO Gateway: Busy Count: 0  Pause Count: 0
+
+  Requests: Outstanding: 1  Device: 24  ByPass: 0
+
+
+
+  [Device-Queued Requests]
+
+
+  IRP               SRB Type   SRB               XRB               Command           MDL               SGList            Timeout
+
+  -----------------------------------------------------------------------------------------------------------------------------------
+
+  ffffe60024d8a840  [SCSI]     ffffe600278da090    n/a         SCSI/WRITE (10)   ffffe60021037010    n/a             30s
+
+  ffffe600276b1e10  [SCSI]     ffffe60025cc2090    n/a         SCSI/READ (10)    ffffe60021686560    n/a             30s
+
+  ffffe600218368b0  [SCSI]     ffffe600277cd5e0    n/a         SCSI/READ (10)    ffffe6002165df50    n/a             30s
+
+  ffffe600218cd420  [SCSI]     ffffe600276a52c0    n/a         SCSI/READ (10)    ffffe60021330f50    n/a             30s
+
+  ffffe60022cc7910  [SCSI]     ffffe60021571a10    n/a         SCSI/READ (10)    ffffe60024dd0b90    n/a             30s
+
+  ffffe60026e156f0  [SCSI]     ffffe60025c503e0    n/a         SCSI/READ (10)    ffffe60026d6d230    n/a             30s
+
+  ffffe6002793fbd0  [SCSI]     ffffe60026999260    n/a         SCSI/READ (10)    ffffe600249da280    n/a             30s
+
+  ffffe60024dd2880  [SCSI]     ffffe60026caa1a0    n/a         SCSI/READ (10)    ffffe600272ae8b0    n/a             30s
+
+  ffffe60027631570  [SCSI]     ffffe60023313270    n/a         SCSI/READ (10)    ffffe6002142bf50    n/a             30s
+
+  ffffe6002197c010  [SCSI]     ffffe600278fdf50    n/a         SCSI/READ (10)    ffffe60027914e50    n/a             30s
+
+  ffffe6002370ebb0  [SCSI]     ffffe60024dcc550    n/a         SCSI/READ (10)    ffffe6002715b390    n/a             30s
+
+  ffffe60026837240  [SCSI]     ffffe600276b9680    n/a         SCSI/READ (10)    ffffe6002790a440    n/a             30s
+
+  ffffe60022040510  [SCSI]     ffffe6002723e850    n/a         SCSI/READ (10)    ffffe60026a494f0    n/a             30s
+
+  ffffe600219e1bd0  [SCSI]     ffffe6002696f3c0    n/a         SCSI/READ (10)    ffffe600218ba460    n/a             30s
+
+  ffffe600218724c0  [SCSI]     ffffe60021a3a270    n/a         SCSI/READ (10)    ffffe6002518c900    n/a             30s
+
+  ffffe60027943e10  [SCSI]     ffffe60023215250    n/a         SCSI/READ (10)    ffffe60021573bc0    n/a             30s
+
+  ffffe600275dcc20  [SCSI]     ffffe60024da5180    n/a         SCSI/READ (10)    ffffe600216a0640    n/a             30s
+
+  ffffe60021a349e0  [SCSI]     ffffe600271d4090    n/a         SCSI/READ (10)    ffffe6002682fd00    n/a             30s
+
+  ffffe6002785f190  [SCSI]     ffffe600249f6650    n/a         SCSI/READ (10)    ffffe600214315a0    n/a             30s
+
+  ffffe60021558b80  [SCSI]     ffffe600252500e0    n/a         SCSI/READ (10)    ffffe6002205f8b0    n/a             30s
+
+  ffffe60024dc4a00  [SCSI]     ffffe60022d8e250    n/a         SCSI/READ (10)    ffffe600214e1830    n/a             30s
+
+  ffffe600212fc940  [SCSI]     ffffe60027a64590    n/a         SCSI/READ (10)    ffffe60023112d70    n/a             30s
+
+  ffffe6002192c010  [SCSI]     ffffe60027204600    n/a         SCSI/READ (10)    ffffe6002189aeb0    n/a             30s
+
+  ffffe60024de4bb0  [SCSI]     ffffe6002308e250    n/a         SCSI/READ (10)    ffffe6002127e540    n/a             30s
+
+
+
+  [Bypass-Queued Requests]
+
+
+  IRP               SRB Type   SRB               XRB               Command           MDL               SGList            Timeout
+
+  -----------------------------------------------------------------------------------------------------------------------------------
+
+
+
+  [Outstanding Requests]
+
+
+  IRP               SRB Type   SRB               XRB               Command           MDL               SGList            Timeout
+
+  -----------------------------------------------------------------------------------------------------------------------------------
+
+  ffffe600243aac10  [STORAGE]  ffff8181d57eeed0  ffff8181d57ec010  SCSI/READ (10)    ffffe60024b33c20  ffff8181d57ec0f8  30s
+
+
+
+  [Completed Requests]
+
+
+  IRP               SRB Type   SRB               XRB               Command           MDL               SGList            Timeout
+
+  -----------------------------------------------------------------------------------------------------------------------------------
+
+  '
+storadapter_storunit2_address: ffffe60022cf81a0
+storadapter_storunit2_context: '0: kd> Either this is invalid address or the port
+  model used is not storport'
+usb_tree_Context: 'Dumping HUB Tree - !drvObj 0xffffe60024316700
+
+  --------------------------------------------
+
+
+  Topology
+
+  --------
+
+  1)  D3 !xhci_info 0xffffe60023473310  AMD - PCI: VendorId 0x1022 DeviceId 0x15e0
+  RevisionId 0x00 SubVendorId 0x17aa SubSystemId 0x506f
+
+  D2 !hub_info 0xffffe60024301310 (ROOT)
+
+  01    HS !port_info 0xffffe60022ccd590 <free>
+
+  02    HS !port_info 0xffffe60022cd5590 <free>
+
+  03    HS !port_info 0xffffe600243ec0d0 <free>
+
+  04    HS !port_info 0xffffe600243ea0d0 <free>
+
+  05    SS !port_info 0xffffe600243e9a40 <free>
+
+  06    SS !port_info 0xffffe600243e70d0 <free>
+
+  07    SS !port_info 0xffffe600243e60d0 <free>
+
+  08    SS !port_info 0xffffe600243e5a40 <free>
+
+
+  2)  D3 !xhci_info 0xffffe600234eefd0  AMD - PCI: VendorId 0x1022 DeviceId 0x15e1
+  RevisionId 0x00 SubVendorId 0x17aa SubSystemId 0x506f
+
+  D2 !hub_info 0xffffe600242ac310 (ROOT)
+
+  01 D2 FS !port_info 0xffffe600243e1a40 !device_info 0xffffe600249d30d0Desc: <none>
+
+  02 D3 HS !port_info 0xffffe60020c6ca40 !device_info 0xffffe600249e50d0 Desc: Integrated
+  Camera
+
+  03    SS !port_info 0xffffe60020c69a40 <free>
+
+
+  Enumerated Device List
+
+  ----------------------
+
+  1) !device_info 0xffffe600249e50d0, !devstack ffffe60023af8e20
+
+  Current Device State: ConfiguredSuspended.SuspendedWithHubSuspended.SuspendedInHubSuspend
+
+  Desc: Integrated Camera
+
+  USB\VID_5986&PID_2113&REV_5422 BISON ELECTRONICS INC.
+
+  !ucx_device 0xffffe60024a59af0 !xhci_deviceslots 0xffffe600234eefd0 2 !xhci_info
+  0xffffe600234eefd0
+
+
+  2) !device_info 0xffffe600249d30d0, !devstack ffffe600249cb2f0
+
+  Current Device State: ConfiguredSuspended.SuspendedWithHubSuspended.SuspendedInHubSuspend
+
+  Desc: <none>
+
+  USB\VID_0CF3&PID_E500&REV_0001 Qualcomm Atheros, Inc.
+
+  !ucx_device 0xffffe600249d1970 !xhci_deviceslots 0xffffe600234eefd0 1 !xhci_info
+  0xffffe600234eefd0
+
+
+  Enumerated HUB List
+
+  -------------------
+
+  1)  Root HUB
+
+  Hub FDO: 0xffffe60024314770, PDO: 0xffffe600234d7720, Depth 0
+
+  !hub_info 0xffffe600242ac310
+
+  Current Hub State: Suspended
+
+
+  2)  Root HUB
+
+  Hub FDO: 0xffffe60024300c60, PDO: 0xffffe60023515570, Depth 0
+
+  !hub_info 0xffffe60024301310
+
+  Current Hub State: Suspended'
+vertarget_Context: '0: kd> Windows 10 Kernel Version 16299 MP (4 procs) Free x64
+
+  Product: WinNt, suite: TerminalServer SingleUserTS
+
+  Edition build lab: 16299.15.amd64fre.rs3_release.170928-1534
+
+  Kernel base = 0xfffff803`96090000 PsLoadedModuleList = 0xfffff803`963f1ff0
+
+  Debug session time: Sat Dec 30 08:11:12.345 2017 (UTC + 8:00)
+
+  System Uptime: 0 days 22:55:26.999'
